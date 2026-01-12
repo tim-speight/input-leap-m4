@@ -1,0 +1,33 @@
+dependencies: \
+  /Users/timspeight/repos/input-leap/src/lib/platform/OSXKeyState.cpp \
+  /Users/timspeight/repos/input-leap/src/lib/platform/OSXKeyState.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/KeyState.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/IKeyState.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/key_types.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Event.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTypes.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/IEventQueue.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/KeyMap.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/String.h \
+  /Users/timspeight/repos/input-leap/src/lib/common/common.h \
+  /Users/timspeight/repos/input-leap/builder/src/lib/config.h \
+  /Users/timspeight/repos/input-leap/src/lib/platform/OSXUchrKeyResource.h \
+  /Users/timspeight/repos/input-leap/src/lib/platform/IOSXKeyResource.h \
+  /Users/timspeight/repos/input-leap/src/lib/platform/OSXMediaKeySupport.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/Arch.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchDaemonUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/ArchDaemonNone.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchDaemon.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchLogUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchLog.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/ELevel.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchMultithreadPosix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchMultithread.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchNetworkBSD.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchNetwork.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchSystemUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchSystem.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchTaskBarXWindows.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchTaskBar.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Log.h

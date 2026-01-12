@@ -178,7 +178,7 @@ if (WIN32)
     set_property(SOURCE res/win/InputLeap.rc PROPERTY COMPILE_FLAGS /nologo)
 endif()
 
-add_executable (input-leap WIN32
+add_executable(input-leap MACOSX_BUNDLE
     ${GUI_COMMON_SOURCE_FILES}
     ${GUI_COMMON_HEADER_FILES}
     ${GUI_SOURCE_FILES}
@@ -187,6 +187,31 @@ add_executable (input-leap WIN32
     ${GUI_RC_FILES}
     res/InputLeap.qrc
 )
+
+# Add macOS app icon to the bundle
+set_source_files_properties(
+    ${CMAKE_SOURCE_DIR}/res/InputLeap.icns
+    PROPERTIES MACOSX_PACKAGE_LOCATION "Resources"
+)
+
+target_sources(input-leap PRIVATE
+    ${CMAKE_SOURCE_DIR}/res/InputLeap.icns
+)
+
+set(CMAKE_OSX_DEPLOYMENT_TARGET "12.0")
+
+if(APPLE)
+    set_target_properties(input-leap PROPERTIES
+        MACOSX_BUNDLE_GUI_IDENTIFIER "org.inputleap.tahoe"
+        MACOSX_BUNDLE_BUNDLE_NAME "InputLeap"
+        MACOSX_BUNDLE_INFO_PLIST ${CMAKE_SOURCE_DIR}/cmake/Info.plist.in
+        MACOSX_BUNDLE_BUNDLE_VERSION "${INPUTLEAP_VERSION}"
+        MACOSX_BUNDLE_SHORT_VERSION_STRING "${INPUTLEAP_VERSION}"
+        INSTALL_RPATH "@executable_path/../Frameworks"
+        XCODE_ATTRIBUTE_CODE_SIGN_ENTITLEMENTS "${CMAKE_SOURCE_DIR}/cmake/InputLeap.entitlements"
+        XCODE_ATTRIBUTE_ENABLE_HARDENED_RUNTIME YES
+    )
+endif()
 
 include_directories (./src)
 

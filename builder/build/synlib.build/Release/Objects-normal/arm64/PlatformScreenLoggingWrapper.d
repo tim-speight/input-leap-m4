@@ -1,0 +1,36 @@
+dependencies: \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/PlatformScreenLoggingWrapper.cpp \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/PlatformScreenLoggingWrapper.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/IPlatformScreen.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/DragInformation.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTypes.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/clipboard_types.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/IScreen.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Event.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/IPrimaryScreen.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/key_types.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/mouse_types.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/ISecondaryScreen.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/IKeyState.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/IEventQueue.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/option_types.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Log.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchMultithread.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/Arch.h \
+  /Users/timspeight/repos/input-leap/src/lib/common/common.h \
+  /Users/timspeight/repos/input-leap/builder/src/lib/config.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchDaemonUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/ArchDaemonNone.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchDaemon.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchLogUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchLog.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/ELevel.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchMultithreadPosix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchNetworkBSD.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchNetwork.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchSystemUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchSystem.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchTaskBarXWindows.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchTaskBar.h

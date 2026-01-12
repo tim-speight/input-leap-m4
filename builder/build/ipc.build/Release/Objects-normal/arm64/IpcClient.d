@@ -1,0 +1,20 @@
+dependencies: \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcClient.cpp \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcClient.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/NetworkAddress.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTypes.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchNetwork.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/TCPSocket.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTarget.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/IDataSocket.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/ISocket.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Event.h \
+  /Users/timspeight/repos/input-leap/src/lib/io/IStream.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/IEventQueue.h \
+  /Users/timspeight/repos/input-leap/src/lib/net/ISocketMultiplexerJob.h \
+  /Users/timspeight/repos/input-leap/src/lib/io/StreamBuffer.h \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/Ipc.h \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcServerProxy.h \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcMessage.h

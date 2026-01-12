@@ -1,0 +1,32 @@
+dependencies: \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcClientProxy.cpp \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcClientProxy.h \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/Ipc.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchMultithread.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTypes.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Event.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Fwd.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/EventTarget.h \
+  /Users/timspeight/repos/input-leap/src/lib/ipc/IpcMessage.h \
+  /Users/timspeight/repos/input-leap/src/lib/inputleap/ProtocolUtil.h \
+  /Users/timspeight/repos/input-leap/src/lib/io/XIO.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/XBase.h \
+  /Users/timspeight/repos/input-leap/src/lib/io/IStream.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/IEventQueue.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/Arch.h \
+  /Users/timspeight/repos/input-leap/src/lib/common/common.h \
+  /Users/timspeight/repos/input-leap/builder/src/lib/config.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchDaemonUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/ArchDaemonNone.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchDaemon.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchLogUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchLog.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/ELevel.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchMultithreadPosix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchNetworkBSD.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchNetwork.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchSystemUnix.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchSystem.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/unix/ArchTaskBarXWindows.h \
+  /Users/timspeight/repos/input-leap/src/lib/arch/IArchTaskBar.h \
+  /Users/timspeight/repos/input-leap/src/lib/base/Log.h
