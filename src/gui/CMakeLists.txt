@@ -188,6 +188,30 @@ add_executable(input-leap MACOSX_BUNDLE
     res/InputLeap.qrc
 )
 
+if(APPLE)
+    # macOS bundle Info.plist
+    set_target_properties(input-leap PROPERTIES
+        MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Info.plist.in"
+    )
+
+    # Copy server binary into the bundle after build
+    add_custom_command(TARGET input-leap POST_BUILD
+        COMMAND ${CMAKE_COMMAND} -E copy
+            $<TARGET_FILE:input-leaps>
+            "$<TARGET_BUNDLE_CONTENT_DIR:input-leap>/MacOS/input-leaps"
+    )
+
+    # Copy client binary into the bundle after build
+    add_custom_command(TARGET input-leap POST_BUILD
+        COMMAND ${CMAKE_COMMAND} -E copy
+            $<TARGET_FILE:input-leapc>
+            "$<TARGET_BUNDLE_CONTENT_DIR:input-leap>/MacOS/input-leapc"
+    )
+    set_target_properties(input-leap PROPERTIES
+        XCODE_ATTRIBUTE_CODE_SIGN_ENTITLEMENTS "${CMAKE_CURRENT_SOURCE_DIR}/input-leap.entitlements"
+    )
+endif()
+
 # Add macOS app icon to the bundle
 set_source_files_properties(
     ${CMAKE_SOURCE_DIR}/res/InputLeap.icns
@@ -249,7 +273,15 @@ endif()
 target_link_libraries (input-leap common)
 
 if (${CMAKE_SYSTEM_NAME} MATCHES "Darwin")
+    # Install the main GUI executable
     install(TARGETS input-leap DESTINATION ${INPUTLEAP_BUNDLE_BINARY_DIR})
+
+    # Install the server and client executables into the bundle
+    install(FILES
+        $<TARGET_FILE:input-leaps>
+        $<TARGET_FILE:input-leapc>
+        DESTINATION ${INPUTLEAP_BUNDLE_BINARY_DIR}
+    )
 elseif (${CMAKE_SYSTEM_NAME} MATCHES "Linux" OR ${CMAKE_SYSTEM_NAME} MATCHES "BSD")
     install (TARGETS input-leap DESTINATION bin)
 elseif(WIN32)

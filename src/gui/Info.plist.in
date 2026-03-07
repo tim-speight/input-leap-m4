@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- Basic bundle metadata -->
+    <key>CFBundleName</key>
+    <string>Input Leap</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>Input Leap</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>org.inputleap.tahoe</string>
+
+    <key>CFBundleVersion</key>
+    <string>@INPUTLEAP_VERSION@</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>@INPUTLEAP_VERSION@</string>
+
+    <key>CFBundleExecutable</key>
+    <string>input-leap</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>LSMinimumSystemVersion</key>
+    <string>11.0</string>
+
+    <!-- Required for GUI apps -->
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+
+    <!-- TCC (Privacy) usage descriptions -->
+    <key>NSInputMonitoringUsageDescription</key>
+    <string>Input Leap requires permission to monitor input events so it can switch control between computers.</string>
+
+    <key>NSAccessibilityUsageDescription</key>
+    <string>Input Leap needs accessibility access to control the mouse and keyboard across devices.</string>
+
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Input Leap uses Apple Events to coordinate control between systems.</string>
+
+    <!-- High DPI support -->
+    <key>NSHighResolutionCapable</key>
+    <true/>
+
+</dict>
+</plist>
+
